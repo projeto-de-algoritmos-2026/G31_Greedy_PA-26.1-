@@ -1,0 +1,24 @@
+<div class="app-container">
+  <header class="toolbar">
+    <div class="brand">
+      <span class="icon">🗺️</span>
+      <h1>Calculadora de Rotas - Gama</h1>
+    </div>
+    
+    <div class="actions">
+      <div class="status-badge"
+           *ngIf="selectionStatus"
+           [style.background-color]="selectionStatus.color">
+        {{ selectionStatus.text }}
+      </div>
+      <div class="distance-badge" *ngIf="distanceInfo">
+        📏 {{ distanceInfo }}
+      </div>
+      <button class="btn-clear" (click)="clearSelection()">Limpar Rota</button>
+    </div>
+  </header>
+
+  <main class="map-container">
+    <div id="map"></div>
+  </main>
+</div>
