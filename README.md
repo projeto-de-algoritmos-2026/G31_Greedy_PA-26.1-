@@ -37,3 +37,18 @@ Rode o comando abaixo para rodar o projeto
 ```
 
 Siga para [http://localhost:4200/](http://localhost:4200/) para ver a aplicação rodando
+
+## Screenshots
+
+### Tela Inicial
+![Tela Inicial](./images/tela-inicial.png)
+
+### Rota Selecionada
+![Rota Selecionada](./images/rota-selecionada.png)
+
+### Ponto de Parada Selecionado
+![Ponto de Parada Selecionado](./images/ponto-de-parada-selecionado.png)
+
+## Link do Vídeo
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/abJ6u5OwnoQ" title="Greedy PA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
